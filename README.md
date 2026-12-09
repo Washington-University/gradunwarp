@@ -5,7 +5,7 @@
 `dwigradunwarp` is a Python toolbox for correcting the gradient nonlinearity effects in diffusion-weighted MRI (DWI) data. Currently, it can
 process Siemens data. Development input for other vendors is welcome!  
 
-This toolbox is based on the `gradunwarp` package - (Human Connectome Project version of the gradunwarp package)[https://github.com/Washington-University/gradunwarp].
+This toolbox is based on the `gradunwarp` package - [Human Connectome Project version of the gradunwarp package](https://github.com/Washington-University/gradunwarp).
 All original development credit belongs to the `gradunwarp` developers.
 
 > [!IMPORTANT]  
