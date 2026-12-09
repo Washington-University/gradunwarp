@@ -5,7 +5,7 @@
 `dwigradunwarp` is a Python toolbox for correcting the gradient nonlinearity effects in diffusion-weighted MRI (DWI) data. Currently, it can
 process Siemens data. Development input for other vendors is welcome!  
 
-This toolbox is based on the `gradunwarp` package - [Human Connectome Project version of the gradunwarp package][https://github.com/Washington-University/gradunwarp].
+This toolbox is based on the `gradunwarp` package - (Human Connectome Project version of the gradunwarp package)[https://github.com/Washington-University/gradunwarp].
 All original development credit belongs to the `gradunwarp` developers.
 
 > [!IMPORTANT]  
@@ -24,10 +24,10 @@ All original development credit belongs to the `gradunwarp` developers.
  
 
 ## Exposed commands
-`dwigradunwarp` - full utility. Runs spatial unwarping and voxelwise B-matrix calculation on the 4D DWI input data.
-`gradient_unwarp` - spatial unwarping tool, functionally very similar to the original `gradient_unwarp.py`
-`voxelwise_bmatrix` - estimates only the voxelwise B-matrix given the 4D DWI data and .coeff file (or pre-evaluated .npz file)
-`evaluate_spharms` - evaluates the spherical harmonic coefficients from the .coeff file and stores them as .npz. Allows for immediate reuse on data from the same hardware.  
+`dwigradunwarp` - full utility. Runs spatial unwarping and voxelwise B-matrix calculation on the 4D DWI input data.  
+`gradient_unwarp` - spatial unwarping tool, functionally very similar to the original `gradient_unwarp.py`  
+`voxelwise_bmatrix` - estimates only the voxelwise B-matrix given the 4D DWI data and .coeff file (or pre-evaluated .npz file)  
+`evaluate_spharms` - evaluates the spherical harmonic coefficients from the .coeff file and stores them as .npz. Allows for immediate reuse on data from the same hardware.    
 
 
 
@@ -36,7 +36,10 @@ TODO
 
 
 ## Usage
-TODO 
+Generally, the most common usage follows the full utility command
+```bash
+dwigradunwarp --i <dwi.nii> --coeff <grad.coeff> --out </path/to/output_prefix>
+```
 
 
 ## Required inputs
