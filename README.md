@@ -6,7 +6,6 @@
 process Siemens data. Development input for other vendors is welcome!  
 
 This toolbox is based on the `gradunwarp` package - [Human Connectome Project version of the gradunwarp package](https://github.com/Washington-University/gradunwarp).
-All original development credit belongs to the `gradunwarp` developers.
 
 > [!IMPORTANT]  
 > I have most of the code ready, I just need to organize it into the repo. **ETA Dec 2026 / Jan 2027**
