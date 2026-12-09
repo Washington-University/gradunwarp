@@ -1,8 +1,9 @@
 # Copyright and Licenses
 
-This is the [Human Connectome Project gradunwarp package][gradunwarp-hcp]. 
+`dwigradunwarp` is a fork of the [Human Connectome Project gradunwarp package][gradunwarp-hcp], which itself was forked from a ["no longer actively maintained" gradunwarp package][gradunwarp-ksubramz].
 
-It is forked from a ["no longer actively maintained" gradunwarp package][gradunwarp-ksubramz].
+The notice below contains the information from the `gradunwarp` package. The license information for the present `dwigradunwarp` is specified in the LICENSE file.
+---
 
 This fork contains changes made for and by the WU-Minn Human Connectome Project consortium ([HCP][HCP]).
 

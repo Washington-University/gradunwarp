@@ -6,7 +6,8 @@
 ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ##
 import logging
 
-VERSION = '1.2.3'
+# TODO: make this dynamic instead of hard-coded versioning
+VERSION = '0.1.0'
 
 usage = '''
 gradient_unwarp infile outfile manufacturer -g <coefficient file> [optional arguments]
