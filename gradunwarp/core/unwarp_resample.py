@@ -170,6 +170,10 @@ class Unwarper(object):
                 vjacdet_lps = 1
             else:
                 vjacdet_lps = eval_siemens_jacobian_mult(dv, grid_spacing)
+            # if polarity is negative, the jacobian is also inversed
+            # (once, not for every slice)
+            if self.polarity == -1:
+                vjacdet_lps = 1. / vjacdet_lps
 
         # essentially pre-allocating everything
         out = np.empty((nr, nc, ns), dtype=np.float32)
@@ -254,10 +258,6 @@ class Unwarper(object):
             # Multiply the intensity with the Jacobian det, if needed
             if not self.nojac:
                 jim2.fill(0.)
-                # if polarity is negative, the jacobian is also inversed
-                if self.polarity == -1:
-                    vjacdet_lps = 1. / vjacdet_lps
-
                 ndimage.map_coordinates(vjacdet_lps,
                                         vrcsg,
                                         output=vjacdet_lpsw,
