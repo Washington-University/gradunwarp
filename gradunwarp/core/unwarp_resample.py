@@ -302,9 +302,10 @@ def eval_siemens_jacobian_mult(F, dxyz):
     if d0 == 0 or d1 == 0 or d2 == 0:
         raise ValueError('weirdness found in Jacobian calculation')
 
-    dFxdx, dFxdy, dFxdz = np.gradient(F.x, d0, d1, d2)
-    dFydx, dFydy, dFydz = np.gradient(F.y, d0, d1, d2)
-    dFzdx, dFzdy, dFzdz = np.gradient(F.z, d0, d1, d2)
+    # F is sampled on a np.meshgrid grid, where y varies along axis 0 and x along axis 1
+    dFxdy, dFxdx, dFxdz = np.gradient(F.x, d1, d0, d2)
+    dFydy, dFydx, dFydz = np.gradient(F.y, d1, d0, d2)
+    dFzdy, dFzdx, dFzdz = np.gradient(F.z, d1, d0, d2)
 
     jacdet = (1. + dFxdx) * (1. + dFydy) * (1. + dFzdz) \
            - (1. + dFxdx) * dFydz * dFzdy \
